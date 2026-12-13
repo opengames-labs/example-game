@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/opengames-labs/sdk/main/packages/protocol/schemas/catalog.v1.schema.json",
+  "schemaVersion": 1,
+  "games": [
+    {
+      "id": "example-game",
+      "name": "Example Game",
+      "description": "Reference JS/TS multiplayer game demonstrating the OpenGames SDKs, the Plugin CLI and the release flow.",
+      "homepage": "https://github.com/opengames-labs/example-game",
+      "coverImage": "https://raw.githubusercontent.com/opengames-labs/example-game/main/assets/cover.png",
+      "license": "AGPL-3.0",
+      "editablePermissions": [
+        {
+          "id": "startMatch",
+          "name": "Start matches",
+          "description": "Start a match for everyone in the lobby."
+        },
+        {
+          "id": "modifyMaxLobbySize",
+          "name": "Change lobby size",
+          "description": "Change how many players can join a lobby."
+        }
+      ],
+      "versions": []
+    }
+  ]
+}
